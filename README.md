@@ -1,73 +1,95 @@
-# React + TypeScript + Vite
+# HospiConnect 🏥
+### Real-Time Hospital Bed & OPD Queue Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+HospiConnect is a modern, full-stack hospital management solution designed to reduce patient waiting times and optimize hospital operations. Built with a premium, responsive UI using **React, Tailwind CSS v4, and Shadcn UI**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Key Features
 
-## React Compiler
+### 1. 📂 Integrated Dashboard Suite
+*   **Admin Dashboard**: High-level overview of hospital performance, total occupancy, and real-time alerts.
+*   **Staff Dashboard**: Central command for Ward Staff and Receptionists to manage admissions and OPD tokens.
+*   **Doctor Portal**: A dedicated space for doctors to review, accept, or reject incoming patient appointment requests.
+*   **Patient Portal**: An immersive "Live HUD" for patients to track their token status, wait time, and ward availability.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 2. ⚡ Real-Time Operations
+*   **Live Queue Sync**: Instant updates when a doctor calls a patient; the patient dashboard transitions to "Serving Now."
+*   **Bed Management**: Track bed status (Available, Occupied, Cleaning) with one-click updates.
+*   **Smart Triage**: Real-time calculation of "Patients Ahead" and estimated waiting times.
 
-## Expanding the ESLint configuration
+### 3. 📅 Appointment Lifecycle
+*   **Doctor Discovery**: Browse doctors by city, specialty, and rating.
+*   **Request-to-Token Flow**: Patients send requests; doctors approve/reject; tokens are generated automatically upon approval.
+*   **History Tracking**: Keep a secure log of all past consultations.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Technology Stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+*   **Frontend**: React 19 (Vite)
+*   **Styling**: Tailwind CSS v3.4 + PostCSS 8
+*   **UI Components**: Shadcn UI (Radix Primitives)
+*   **Icons**: Lucide React
+*   **State Management**: React Context API
+*   **Animations**: Framer Motion & CSS Keyframes
+*   **Notifications**: React Hot Toast
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📸 Dashboard Previews
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+> [!TIP]
+> **Admin Terminal**: Use to oversee hospital-wide load and bottlenecks.
+> **Patient HUD**: Use to stay updated on your token without standing in lines.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## 🛠️ Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/ommankar-coder/HospiConnect.git
+   cd HospiConnect
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Run in Development Mode**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for Production**
+   ```bash
+   npm run build
+   ```
+
+---
+
+## 🔒 User Roles (Demo Access)
+
+*   **Admin**: Full access to all modules.
+*   **Staff**: Access to Bed Management & Queue Desk.
+*   **Patient**: Access to Booking and Live Token Tracking.
+
+---
+
+## 📜 Roadmap
+- [x] Dedicated Doctor Approval Portal
+- [x] Responsive Sidebar Navigation
+- [x] Real-time State Synchronization
+- [ ] Integration with Socket.io for Multi-server Sync
+- [ ] PDF Token Generation
+- [ ] Blood Bank and Pharmacy Module Integration
+
+---
+
+## ⚖️ License
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+**Crafted with ❤️ by [HospiConnect Team]**
